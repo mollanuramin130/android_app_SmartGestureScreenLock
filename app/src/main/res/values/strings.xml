@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Gesture Lock</string>
+    <string name="app_subtitle">Double tap anywhere to lock screen</string>
+
+    <string name="device_admin_section">Device Admin</string>
+    <string name="device_admin_label">Smart Gesture Lock</string>
+    <string name="device_admin_description">Allows locking the screen with a double tap gesture.</string>
+    <string name="device_admin_explanation">Enable this to lock your screen with a double tap anywhere on the display.</string>
+    <string name="device_admin_enabled">Device admin enabled</string>
+    <string name="device_admin_disabled">Device admin disabled</string>
+    <string name="btn_enable_device_admin">Enable Device Admin</string>
+    <string name="status_device_admin_on">Enabled</string>
+    <string name="status_device_admin_off">Not enabled</string>
+
+    <string name="gesture_service_section">Gesture Service</string>
+    <string name="start_gesture_service">Start Gesture Service</string>
+    <string name="enable_double_tap">Enable Double Tap</string>
+
+    <string name="notification_title">Gesture service active</string>
+    <string name="notification_text">Double tap to lock screen</string>
+    <string name="channel_gesture_name">Gesture service</string>
+
+    <string name="usage_hint">Enable Device Admin first, then turn on the gesture service. Grant overlay permission when prompted. Double tap anywhere on the screen to lock.</string>
+</resources>
